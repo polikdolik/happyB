@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Invitation</title>
+  <link rel="stylesheet" href="happyB.css">
+  
+</head>
+
+<body>
+  <div class="envelope" onclick="this.classList.toggle('open')">
+    <div class="flap"></div>
+    <div class="letter">
+      <h1>💌 Привет - привет!</h1>
+      <img src="photo/funGrannny.jpg" alt="Birthday Celebration">
+      <p>А знаете, что случится 6 сентября?</p>
+        <p>Правильно — я становлюсь ещё на год мудрее (и чуть веселее 😜)! Приглашаю ТЕБЯ-ТЕБЯ повеселиться вместе со мной !</p>
+        
+
+      <div class="details">
+        <p><b>📅 Date:</b> Сентябрь 6, 2025</p>
+        <p><b>🕒 Time:</b> 09:00</p>
+        <p><b>📍 Place:</b> Едем кататься на байдарках </p>
+        <p><b>🎁 Dress code:</b> Головной убор и купальник( плавки)! </p>
+        <p class="ps" ><b>P.S.</b>С собой желательно взять бутылку воды. Плывём с гидропарка в сторону Большой Даниловки. 
+            Возле ресторана Дубровский отдых, купание +-30 мин и назад в гидропарк. Всего 3-3,5 часа. Я возьму нам перекус - бутерброды, а потом — сюрприз! 🎉🥓🍟🥤</p>
+      
+          </div>
+
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+  const envelope = document.querySelector('.envelope');
+
+  envelope.addEventListener('click', () => {
+    if (envelope.classList.contains('open')) {
+      // запускаємо конфеті
+      confetti({
+        particleCount: 150,
+        spread: 80,
+        origin: { y: 0.6 }
+      });
+    }
+  });
+</script>
+
+
+
+</body>
+</html>
